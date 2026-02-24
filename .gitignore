@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+bin/
+*.o
+*.exe
+*.out
+
+# macOS junk
+.DS_Store
+
+# Language Server junk (for Nvim)
+.cache/
+compile_commands.json
+.clangd/
+
+# just for safety
+GoL
+MyApp
